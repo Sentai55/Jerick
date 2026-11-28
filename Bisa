@@ -127,7 +127,7 @@ elseif game.PlaceId == RAID_PLACE_ID then
         :WaitForChild("RF")
         :WaitForChild("Retry")
 
-    local OFFSET_DISTANCE = 10
+    local OFFSET_DISTANCE = 9
     local ATTACK_DELAY = 0.2
     local RETRY_WAIT = 25
 
